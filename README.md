@@ -4,6 +4,8 @@ An interactive double pendulum simulator. It animates the pendulum with a fading
 trail and shows a Lyapunov map of starting angles: click a point on the map to
 start the pendulum from those angles and see how chaotic it is.
 
+![Double pendulum simulator: the animated pendulum with its trail on the left, the Lyapunov map and controls on the right](docs/screenshot.png)
+
 ## Install
 
 Requires Python 3.9+.
